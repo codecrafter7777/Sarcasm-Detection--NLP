@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/
+
+# Virtual Environments
+venv/
+env/
+
+# OS junk
+.DS_Store
